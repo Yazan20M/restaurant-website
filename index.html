@@ -1,0 +1,483 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Cuisine | Restaurant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">La Cuisine</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reservation">Reservation</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- Carousel -->
+        <div id="home" class="carousel slide" data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#home"
+                    data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+
+                <button type="button" data-bs-target="#home"
+                    data-bs-slide-to="1" aria-label="Slide 2"></button>
+
+                <button type="button" data-bs-target="#home"
+                    data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="images/slide1.jpg" class="d-block w-100" alt="Restaurant dish">
+                    <div class="carousel-caption">
+                        <h1>Welcome to La Cuisine</h1>
+                        <p>Traditional flavors with modern cooking.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/slide2.jpg" class="d-block w-100" alt="Fresh food">
+                    <div class="carousel-caption">
+                        <h2>Fresh Ingredients</h2>
+                        <p>Prepared daily by our chefs.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/slide3.jpg" class="d-block w-100" alt="Restaurant meal">
+                    <div class="carousel-caption">
+                        <h2>Great Dining Experience</h2>
+                        <p>Enjoy your meal with family and friends.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button"
+                data-bs-target="#home" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+
+            <button class="carousel-control-next" type="button"
+                data-bs-target="#home" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+
+        </div>
+
+        <!-- Menu -->
+        <section id="menu" class="py-5">
+            <div class="container">
+
+                <h2 class="text-center fw-bold">Our Menu</h2>
+                <p class="text-center text-muted mb-5">
+                    Discover our chef's finest creations
+                </p>
+
+                <div class="row g-4">
+
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="card h-100">
+                            <img src="images/salad.jpg" class="card-img-top" alt="Mediterranean Salad">
+
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Mediterranean Salad</h3>
+                                <p class="card-text text-muted">
+                                    Fresh greens, feta cheese, olives, and tomatoes with balsamic dressing.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="text-success fw-bold fs-5">$12.99</span>
+                                    <button type="button" class="btn btn-outline-success btn-sm"
+                                        data-bs-toggle="modal" data-bs-target="#orderModal">
+                                        Order Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="card h-100">
+                            <img src="images/pizza.jpg" class="card-img-top" alt="Margherita Pizza">
+
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Margherita Pizza</h3>
+                                <p class="card-text text-muted">
+                                    Classic Italian pizza with mozzarella, basil, and tomato sauce.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="text-success fw-bold fs-5">$16.99</span>
+                                    <button type="button" class="btn btn-outline-success btn-sm"
+                                        data-bs-toggle="modal" data-bs-target="#orderModal">
+                                        Order Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="card h-100">
+                            <img src="images/steak.jpg" class="card-img-top" alt="Grilled Ribeye Steak">
+
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Grilled Ribeye Steak</h3>
+                                <p class="card-text text-muted">
+                                    Grilled beef steak served with roasted vegetables and herb butter.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="text-success fw-bold fs-5">$34.99</span>
+                                    <button type="button" class="btn btn-outline-success btn-sm"
+                                        data-bs-toggle="modal" data-bs-target="#orderModal">
+                                        Order Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="card h-100">
+                            <img src="images/pasta.jpg" class="card-img-top" alt="Truffle Pasta">
+
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Truffle Pasta</h3>
+                                <p class="card-text text-muted">
+                                    Handmade pasta with truffle cream sauce and parmesan cheese.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="text-success fw-bold fs-5">$22.99</span>
+                                    <button type="button" class="btn btn-outline-success btn-sm"
+                                        data-bs-toggle="modal" data-bs-target="#orderModal">
+                                        Order Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="card h-100">
+                            <img src="images/salmon.jpg" class="card-img-top" alt="Pan-Seared Salmon">
+
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Pan-Seared Salmon</h3>
+                                <p class="card-text text-muted">
+                                    Fresh salmon served with lemon sauce, asparagus, and quinoa.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="text-success fw-bold fs-5">$28.99</span>
+                                    <button type="button" class="btn btn-outline-success btn-sm"
+                                        data-bs-toggle="modal" data-bs-target="#orderModal">
+                                        Order Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="card h-100">
+                            <img src="images/cake.jpg" class="card-img-top" alt="Chocolate Lava Cake">
+
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Chocolate Lava Cake</h3>
+                                <p class="card-text text-muted">
+                                    Warm chocolate cake with a molten center and vanilla ice cream.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+                                    <span class="text-success fw-bold fs-5">$10.99</span>
+                                    <button type="button" class="btn btn-outline-success btn-sm"
+                                        data-bs-toggle="modal" data-bs-target="#orderModal">
+                                        Order Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="py-5 bg-light">
+            <div class="container">
+                <div class="row align-items-center g-4">
+
+                    <div class="col-md-6">
+                        <img src="images/about.jpg" class="img-fluid rounded shadow-sm"
+                            alt="La Cuisine restaurant food">
+                    </div>
+
+                    <div class="col-md-6">
+                        <h2 class="fw-bold mb-3">Our Story</h2>
+
+                        <p class="text-muted">
+                            Founded in 2015, La Cuisine combines traditional flavors
+                            with modern cooking techniques. Our chef has over
+                            20 years of experience.
+                        </p>
+
+                        <p class="text-muted">
+                            We use fresh local ingredients and aim to provide
+                            a great dining experience for every guest.
+                        </p>
+
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <span class="text-success me-2">✓</span>
+                                Fresh local ingredients
+                            </li>
+                            <li class="mb-2">
+                                <span class="text-success me-2">✓</span>
+                                Award-winning chef
+                            </li>
+                            <li class="mb-2">
+                                <span class="text-success me-2">✓</span>
+                                Cozy atmosphere
+                            </li>
+                            <li class="mb-2">
+                                <span class="text-success me-2">✓</span>
+                                Private dining available
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation -->
+        <section id="reservation" class="py-5 text-center">
+            <div class="container">
+
+                <h2 class="fw-bold mb-3">Make a Reservation</h2>
+
+                <p class="text-muted mb-4">
+                    Book your table for an unforgettable dining experience.
+                </p>
+
+                <button type="button" class="btn btn-success btn-lg"
+                    data-bs-toggle="modal" data-bs-target="#bookingModal">
+                    Reserve a Table
+                </button>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Reservation Modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1"
+        role="dialog" aria-labelledby="bookingTitle" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h2 class="modal-title h5" id="bookingTitle">Reserve a Table</h2>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <form id="bookingForm">
+
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="name"
+                                placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email"
+                                placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="date" class="form-label">Date</label>
+                            <input type="date" class="form-control" id="date" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="time" class="form-label">Time</label>
+                            <input type="time" class="form-control" id="time" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="guests" class="form-label">Number of Guests</label>
+
+                            <select class="form-select" id="guests" required>
+                                <option value="">Select number of guests</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5 People</option>
+                                <option value="6">6 People</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn-success w-100">
+                            Confirm Reservation
+                        </button>
+
+                        <p class="text-muted small text-center mt-3 mb-0">
+                            This is a demo reservation form.
+                        </p>
+
+                    </form>
+
+                    <div id="bookingMessage" class="alert alert-success mt-3 d-none" role="status">
+                        Demo reservation completed successfully.
+                        No actual table has been booked.
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Modal -->
+    <div class="modal fade" id="orderModal" tabindex="-1"
+        role="dialog" aria-labelledby="orderTitle" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h2 class="modal-title h5" id="orderTitle">Order Now</h2>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <p>Online ordering is not available yet.</p>
+                    <p class="mb-0">You can reserve a table to enjoy our menu.</p>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">Close</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <h3 class="text-success h5">Location</h3>
+                    <p class="mb-1">123 Gourmet Street</p>
+                    <p class="mb-1">Gaza City, Palestine</p>
+                    <p class="mb-1">Phone: +970 8 123 4567</p>
+                    <p class="mb-0">Email: info@lacuisine.com</p>
+                </div>
+
+                <div class="col-md-4">
+                    <h3 class="text-success h5">Opening Hours</h3>
+                    <p class="mb-1">Monday - Friday: 11 AM - 10 PM</p>
+                    <p class="mb-1">Saturday: 10 AM - 11 PM</p>
+                    <p class="mb-0">Sunday: 10 AM - 9 PM</p>
+                </div>
+
+                <div class="col-md-4">
+                    <h3 class="text-success h5">Follow Us</h3>
+                    <p>Follow us for news and special offers.</p>
+
+                    <a href="https://www.facebook.com/" class="btn btn-outline-success btn-sm mb-2">
+                        Facebook
+                    </a>
+
+                    <a href="https://www.instagram.com/" class="btn btn-outline-success btn-sm mb-2">
+                        Instagram
+                    </a>
+
+                    <a href="https://www.twitter.com/" class="btn btn-outline-success btn-sm mb-2">
+                        Twitter
+                    </a>
+                </div>
+
+            </div>
+
+            <hr class="border-secondary my-4">
+
+            <p class="text-center small mb-2">
+                &copy; 2026 La Cuisine. All rights reserved.
+            </p>
+
+            <p class="text-center small mb-0">
+                Developed by Yazan Al-Kurd | Al-Aqsa University
+            </p>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const form = document.getElementById("bookingForm");
+        const message = document.getElementById("bookingMessage");
+
+        form.addEventListener("submit", function(event) {
+            event.preventDefault();
+            message.classList.remove("d-none");
+            form.reset();
+        });
+
+        document.getElementById("bookingModal").addEventListener("hidden.bs.modal", function() {
+            message.classList.add("d-none");
+        });
+    </script>
+
+</body>
+</html>
